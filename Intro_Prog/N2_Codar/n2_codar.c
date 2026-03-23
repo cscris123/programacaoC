@@ -13,7 +13,7 @@ int main(){
     scanf("%f", &altura);
 
     printf("Digite seu nome: \n");
-    scanf("%s[50]", &nome);
+    scanf("%s", &nome);
 
     printf("Digite sua matricula: \n");
     scanf("%d", &matricula);
