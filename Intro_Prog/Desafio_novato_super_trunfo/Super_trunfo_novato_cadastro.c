@@ -12,13 +12,13 @@ int main() {
     printf("Cadastro da Carta 1\n");
 
     printf("Estado (A a H): ");
-    scanf(" %c", &estado1);
+    scanf("%c", &estado1);
 
     printf("Codigo da carta (ex: A01): ");
-    scanf("%3s", &codigo1);
+    scanf("%s", &codigo1);
 
     printf("Nome da cidade (sem espacos): ");
-    scanf("%s", &cidade1);
+    scanf("%c", &cidade1);
 
     printf("Populacao: ");
     Scanf("%d", &populacao1);
@@ -73,5 +73,5 @@ int main() {
     printf("PIB: %.2f bilhoes de reais\n", pib2);
     printf("Numero de Pontos Turisticos: %d\n", pontos2);
 
-    return 0;
+        return 0;
 }
